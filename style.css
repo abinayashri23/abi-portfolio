@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #101010;
+    color: #e8e3dc;
+    line-height: 1.7;
+}
+
+/* Navigation */
+
+header {
+    width: 100%;
+    padding: 20px 8%;
+    background: rgba(16, 16, 16, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #29251f;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #f2eee7;
+}
+
+nav h2 span {
+    color: #c6a66b;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #bdb8af;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c6a66b;
+}
+
+/* Home */
+
+.hero {
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    background:
+        radial-gradient(circle at 80% 30%, #292319 0%, transparent 35%),
+        linear-gradient(135deg, #101010, #191714);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.welcome {
+    color: #c6a66b;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 62px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    color: #f4efe7;
+}
+
+.hero h1 span {
+    color: #c6a66b;
+}
+
+.hero h3 {
+    color: #c6a66b;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #aaa39a;
+    max-width: 550px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 30px;
+    background: #c6a66b;
+    color: #101010;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e0c38d;
+    transform: translateY(-3px);
+}
+
+/* Common Sections */
+
+section:not(.hero) {
+    padding: 90px 8%;
+    background: #141414;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    font-size: 38px;
+    color: #eee7dc;
+    margin-bottom: 40px;
+}
+
+/* About */
+
+#about p {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #aaa39a;
+    font-size: 17px;
+    line-height: 2;
+}
+
+/* Skills */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: #1d1c1a;
+    border: 1px solid #302b23;
+    padding: 30px 25px;
+    margin: 0;
+    border-radius: 12px;
+    text-align: center;
+    color: #e8e3dc;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #c6a66b;
+    background: #24211c;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.card h3 {
+    color: #c6a66b;
+    margin-bottom: 10px;
+}
+
+/* Education and Internship */
+
+#education,
+#internship {
+    background: #101010;
+}
+
+/* Projects */
+
+#projects {
+    background: #141414;
+}
+
+/* Contact */
+
+#contact {
+    text-align: center;
+    background: #101010;
+}
+
+#contact p {
+    color: #aaa39a;
+    margin: 12px 0;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0b0b0b;
+    color: #888078;
+    border-top: 1px solid #29251f;
+    font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 10% 7%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    section:not(.hero) {
+        padding: 65px 7%;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    section h2 {
+        font-size: 30px;
+    }
+}
